@@ -1,9 +1,33 @@
 {
-  "updatedAt": "2026 年 12 月 18 日",
+  "updatedAt": "2026 年 12 月 19 日",
   "items": [
     {
-      "id": "zhi-yuan-kai-yuan-ocdde-ji-oc2-5-fa-ce",
+      "id": "mei-guo-zhong-guo-neng-qi-ai-quan-6000-zhang-an-10-gu",
       "rank": "01",
+      "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "要闻提示 1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉 3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 4.长安汽车：暂缓阿维塔10%股权转让 5.泡泡玛特旗下IP星星人成为春晚官方吉祥物 6.美国四州联合起诉中美AI巨头，Deep…",
+      "date": "2026 年 12 月 18 日",
+      "time": "10:48 GMT",
+      "tags": [
+        "AI",
+        "科技",
+        "财经",
+        "国际"
+      ],
+      "originalUrl": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+      "points": [
+        "报道聚焦“特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、财经 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、科技、财经 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、财经 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "zhi-yuan-kai-yuan-ocdde-ji-oc2-5-fa-ce",
+      "rank": "02",
       "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
       "source": "RSS",
       "badge": "AI",
@@ -25,44 +49,21 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、中国、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "neng-192-dcu-4g-96",
-      "rank": "02",
-      "title": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "过去，3000瓦是一个服务器机柜的功耗。如今，也可以是一颗国产AI芯片的功耗。 当192颗这样的芯片被装进同一个机柜，整机功耗突破1兆瓦，重量能超过4吨。 这是国产算力厂商在先进制程受限的背景下，给出的一种解题思路。单颗芯片的性能有差距，就通过更大规模的芯粒封装、更高的功耗以及更高速的片间互联，实现系统级高性能。 只是，随着越来越多的芯片被塞进超节点，原本困…",
-      "date": "2026 年 12 月 17 日",
-      "time": "07:19 GMT",
-      "tags": [
-        "AI",
-        "科技",
-        "RSS"
-      ],
-      "originalUrl": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html",
-      "points": [
-        "报道聚焦“单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "gpt-6-3-astra",
+      "id": "ai-claude-opus-da-mo-xing",
       "rank": "03",
-      "title": "GPT-6.3 Astra",
+      "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
       "source": "RSS",
       "badge": "AI",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 As…",
-      "date": "2026 年 12 月 18 日",
-      "time": "05:04 GMT",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制： 从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。 Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起，Claude 将屏蔽 LLM 预训练…",
+      "date": "2026 年 12 月 19 日",
+      "time": "03:20 GMT",
       "tags": [
         "AI",
         "RSS"
       ],
-      "originalUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "originalUrl": "https://www.ithome.com/1/044/408.htm",
       "points": [
-        "报道聚焦“GPT-6.3 Astra”，核心信息来自 RSS 的公开报道。",
+        "报道聚焦“拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练”，核心信息来自 RSS 的公开报道。",
         "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
@@ -92,8 +93,77 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "quan-qiu-chang-ai-ying-jian",
+      "id": "30mb-kai-yuan-skydive-dive-makeup-chang-neng-ai",
       "rank": "05",
+      "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "IT之家 12 月 19 日消息，Notebookcheck 昨日（12 月 18 日）发布博文，介绍了名为 Dive Makeup 的开源项目，成为 OpenAI 全新电脑交互功能 Skydive 的开源平替。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升…",
+      "date": "2026 年 12 月 19 日",
+      "time": "03:07 GMT",
+      "tags": [
+        "AI",
+        "RSS"
+      ],
+      "originalUrl": "https://www.ithome.com/1/044/405.htm",
+      "points": [
+        "报道聚焦“内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "it-1219-123-yun-ji-chu-zhong-chinagt-an-60-gong-zi-anthropic-shi-2-mei",
+      "rank": "06",
+      "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+      "source": "RSS",
+      "badge": "科技",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 19 日星期六，今天的重要科技资讯有： 1. 123 云盘联合创始人致信用户：免费用户基础服务继续保留，在变化中寻找长久运营的平衡点 123 云盘联合创始人称，最近围绕套餐权益、免费流量和文件取回等问题，收到了大量用户意见。由于宣传引导不足，部分用户产生误解，担心无法取回私人文件，甚至认为 123 云…",
+      "date": "2026 年 12 月 18 日",
+      "time": "23:39 GMT",
+      "tags": [
+        "科技",
+        "中国",
+        "RSS"
+      ],
+      "originalUrl": "https://www.ithome.com/1/044/361.htm",
+      "points": [
+        "报道聚焦“IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 科技、中国、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 科技、中国、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 科技、中国、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "gong-bu-xin-ji-chan-ye-ai-xin",
+      "rank": "07",
+      "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线…",
+      "date": "2026 年 12 月 19 日",
+      "time": "02:09 GMT",
+      "tags": [
+        "AI",
+        "财经",
+        "中国",
+        "RSS"
+      ],
+      "originalUrl": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+      "points": [
+        "报道聚焦“地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、财经、中国 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、财经、中国 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、财经、中国 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "quan-qiu-chang-ai-ying-jian",
+      "rank": "08",
       "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
       "source": "RSS",
       "badge": "AI",
@@ -116,30 +186,8 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、国际 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "openai-skydive-vla-wam",
-      "rank": "06",
-      "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。…",
-      "date": "2026 年 12 月 17 日",
-      "time": "03:14 GMT",
-      "tags": [
-        "AI",
-        "RSS"
-      ],
-      "originalUrl": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
-      "points": [
-        "报道聚焦“OpenAI Skydive 引爆具身圈，VLA、WAM 要完？”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
       "id": "deepseek-kai-yuan-guo-chan-da-mo-xing-guo-chan",
-      "rank": "07",
+      "rank": "09",
       "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
       "source": "RSS",
       "badge": "AI",
@@ -161,71 +209,25 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "siri-iphone-skydive-ai-zhi-neng-poki-chang-neng",
-      "rank": "08",
-      "title": "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "IT之家 12 月 18 日消息，开发者 @openmys 今天（12 月 18 日）在 X 平台发布推文， 宣布开源 Poki 智能体项目，是一款在 iPhone 上运行的开源智能体项目，可以完成当前 Siri 无法做到的任务。 推文称，Poki 支持实时语音控制（无需语音 API）、持续屏幕感知、在你说话的同时还能点击和滑动浏览真实的 iOS 应用，在视…",
-      "date": "2026 年 12 月 18 日",
-      "time": "03:52 GMT",
-      "tags": [
-        "AI",
-        "RSS"
-      ],
-      "originalUrl": "https://www.ithome.com/1/043/939.htm",
-      "points": [
-        "报道聚焦“比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "12-17-ri-ai-ti-zhi-neng-da-mo-xing-bu-gong-si-xin-wen",
-      "rank": "09",
-      "title": "寒武纪12月17日回应AI算力话题：智能芯片优化大模型及先进封装布局_公司新闻",
-      "source": "证券之星",
-      "badge": "AI",
-      "summary": "寒武纪12月17日回应AI算力话题：智能芯片优化大模型及先进封装布局_公司新闻 证券之星",
-      "date": "2026 年 12 月 17 日",
-      "time": "23:04 GMT",
-      "tags": [
-        "AI",
-        "科技",
-        "证券之星"
-      ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tempJdXI0a0FHaVl2Ti1vTWdsV0F1Y2FaTVBxeE82QXZhcnFiZUpweVBtUS1vdkRuYU9QMW9LQTZfNnBBbG5aWWN1UkN4R3F4ZzhtZVRIbHBvU1VaTVMzOEZR?oc=5",
-      "points": [
-        "报道聚焦“寒武纪12月17日回应AI算力话题：智能芯片优化大模型及先进封装布局_公司新闻”，核心信息来自 证券之星 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、证券之星 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、科技、证券之星 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、证券之星 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "joint-statement-on-transition-to-post-quantum-cryptography",
+      "id": "60-13-ren-xin-guo-biao-60-100-fa",
       "rank": "10",
-      "title": "Joint statement on transition to post-quantum cryptography",
+      "title": "60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系",
       "source": "RSS",
-      "badge": "AI",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "date": "2026 年 12 月 2 日",
-      "time": "08:00 GMT",
+      "badge": "RSS",
+      "summary": "要闻提示 1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起 2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛” 3.豆包App图标更新！网友：豆包已整容 4.海底捞CEO张勇任新职，年薪1000万元 5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型 6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理…",
+      "date": "2026 年 12 月 18 日",
+      "time": "10:42 GMT",
       "tags": [
-        "AI",
         "RSS"
       ],
-      "originalUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "originalUrl": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html",
       "points": [
-        "报道聚焦“Joint statement on transition to post-quantum cryptography”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     }
   ]
 }
