@@ -1,70 +1,23 @@
 {
-  "updatedAt": "2026 年 12 月 22 日",
+  "updatedAt": "2026 年 12 月 23 日",
   "items": [
     {
-      "id": "ji-zhong-guo-zhong-guo-fa-xin-ai-zhi-neng",
+      "id": "tcl-12-an-quan-deepseek-shou-quan-gong",
       "rank": "01",
-      "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+      "title": "离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉",
       "source": "RSS",
       "badge": "AI",
-      "summary": "要闻提示 1.特朗普：芯片是中国制造的，不卖中国很荒唐 2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器 3.再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣” 4.辞任岚图汽车董事长仅一周！卢放新职务曝光：出任东风本田董事长 5.苹果：正研发新一代AI智能体 6.Anthropic：将限制下一代Opus模型参与大模型预训练研究 今日头条 特…",
-      "date": "2026 年 12 月 21 日",
-      "time": "11:15 GMT",
-      "tags": [
-        "AI",
-        "科技",
-        "中国",
-        "RSS"
-      ],
-      "originalUrl": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
-      "points": [
-        "报道聚焦“曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、中国 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、科技、中国 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、中国 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "chang-gemini-ji-ren",
-      "rank": "02",
-      "title": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "谁掌握算力，谁就掌握谷歌 AI？ 作者丨 刘昱 编辑丨岑峰 今年早些时候的一个周六上午，谷歌联合创始人谢尔盖·布林（Sergey Brin）召集了公司几位 AI 业务高管开了一场会议。他们要讨论的是一个相当敏感的问题，算力。 据英国《金融时报》 12 月 17 日报道，多位知情人士透露，当时 Gemini 的三位技术负责人 Jeff Dean、Noam Sh…",
-      "date": "2026 年 12 月 21 日",
-      "time": "09:20 GMT",
-      "tags": [
-        "AI",
-        "财经",
-        "RSS"
-      ],
-      "originalUrl": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
-      "points": [
-        "报道聚焦“一场周六的算力会议后，Gemini 三位技术负责人都走了”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、财经、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、财经、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、财经、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "openai-gpt-ada-xin-mo-xing-ruan-jian-kimi-7200-mei",
-      "rank": "03",
-      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI 全新模型 GPT-Ada 正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把 1 亿美元的 GPU 算力账单砍到 2800 万美元； 搞芯片设计，它从零手搓出 64 位乱序执行 RISC-V 核心，成功点亮并跑通 Linux，吞吐量干到参考核心的 5 倍； 做系统工程，1 个人类工程师只敲了…",
+      "summary": "要闻提示 1.买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限” 2.DeepSeek 将首次向普通用户收费，但不是包月 3.美参议院通过史上最严AI芯片出口管制法案，中方回应坚决反对 4.魅族前高管李楠放话：烧几万美元Token就能写出华为鸿蒙系统 5.每月收几百块其实挺难！李斌称智驾含在车价里在国内沟通更简单 6.阿里…",
       "date": "2026 年 12 月 22 日",
-      "time": "01:39 GMT",
+      "time": "11:20 GMT",
       "tags": [
         "AI",
         "科技",
         "RSS"
       ],
-      "originalUrl": "https://www.ithome.com/1/045/470.htm",
+      "originalUrl": "https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html",
       "points": [
-        "报道聚焦“OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元”，核心信息来自 RSS 的公开报道。",
+        "报道聚焦“离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉”，核心信息来自 RSS 的公开报道。",
         "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
@@ -72,135 +25,110 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "kai-yuan-ai-jian-guan",
+      "id": "ti-da-mo-xing-ji-mo-ji",
+      "rank": "02",
+      "title": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "赵云峰：谢谢主持人的介绍，也感谢本次活动的邀请。我非常荣幸能和五位技术大牛坐在一起，这是非常难得的学习机会。我是机器之心创始人赵云峰。 我们本场圆桌的主题叫“大模型巨头躬身入局：具身基座的挑战与机遇”。各位都是一线的技术负责人，我们有请各位先做一个简短的自我介绍，并讲一下我们最近在关注什么样的技术问题。那我们先从文总这边开始。 文石磊：我来自章鱼动力，主要负…",
+      "date": "2026 年 12 月 22 日",
+      "time": "08:14 GMT",
+      "tags": [
+        "AI",
+        "科技",
+        "RSS"
+      ],
+      "originalUrl": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+      "points": [
+        "报道聚焦“专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "ti-zhi-neng-fa",
+      "rank": "03",
+      "title": "专题圆桌：打破舱驾体验边界，加速整车智能爆发",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "寰球汽车集团董事长兼CEO 吴迎秋 吴迎秋： 非常高兴也非常荣幸能有这个机会向各位学习。关于汽车智能化、关于AI技术，我绝对是个门外汉。所以从昨天到今天，我真的是在认真学习。 首先，还是要感谢地平线，感谢余凯博士给了我这样一次学习的机会。我是个汽车人，过去习惯用很传统的方式来思考问题。但经过这两天的不断学习，我更加迫切地感觉到：汽车变了。 地平线作为一家智能…",
+      "date": "2026 年 12 月 22 日",
+      "time": "07:57 GMT",
+      "tags": [
+        "AI",
+        "RSS"
+      ],
+      "originalUrl": "https://www.leiphone.com/category/transportation/EGamxwzud7CvVruP.html",
+      "points": [
+        "报道聚焦“专题圆桌：打破舱驾体验边界，加速整车智能爆发”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "11-ji-ren-zuo-benchmark-ai-mo-xing",
       "rank": "04",
-      "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
+      "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
       "source": "RSS",
       "badge": "AI",
-      "summary": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量， 但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临新一轮洗牌。 报道指出作为 AI 算力的核心供应商，英伟达的芯片支撑着各大模型公司的训练与推理。过去一年里，英伟达不再只…",
-      "date": "2026 年 12 月 22 日",
-      "time": "03:03 GMT",
+      "summary": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。 作者丨 张岂萍 编辑丨 张 驰 人 类遥操作采集的机器人演示数据中，往往包含犹豫停顿、轨迹绕路和推进不均等次优片段。 当面临大规模、参差不齐的多任务演示时，视觉-语言-动作（VLA）模型在预训练阶段究竟应当如何利用质量标签？ 是直接剔除低质量片段（…",
+      "date": "2026 年 12 月 23 日",
+      "time": "03:27 GMT",
       "tags": [
         "AI",
         "科技",
-        "财经",
-        "国际"
+        "RSS"
       ],
-      "originalUrl": "https://www.ithome.com/1/045/529.htm",
+      "originalUrl": "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
       "points": [
-        "报道聚焦“纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、财经 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、财经 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、财经 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "ai-mo-xing-oc2-5-fa-bu-flagos-guo-chan-1-27",
+      "id": "zhong-zhi-neng",
       "rank": "05",
-      "title": "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率",
+      "title": "地平线苏治中：如何做好端侧具身智能",
       "source": "RSS",
       "badge": "AI",
-      "summary": "今日，北京智源人工智能研究院正式发布新一代全原子生物分子生成模型 OpenComplex 2.5（OC2.5） 。同期，众智FlagOS社区正式发布OC2.5昇腾适配代码及推理镜像， 实现前沿AI制药模型发布首日（Day-0）即在国产算力上获得高性能训练与推理支持。 OC2.5能够为蛋白质、核酸和小分子生成多种可能的三维构象，刻画生物分子在不同状态下的空间结…",
-      "date": "2026 年 12 月 21 日",
-      "time": "07:53 GMT",
+      "summary": "苏治中： 谢谢主持人的介绍，非常欢迎大家来到地平线技术生态大会。我们已经花了一天半的时间去介绍地平线和合作伙伴在汽车领域的进展，现在让我们正式进入具身智能的世界。 我是地平线研究院副院长、机器人实验室主任，苏治中。今天我分享的题目是《如何做好具身智能》。这个话题好像有点太大了，那我们把它收敛到端侧。其实近几年以来，具身智能的技术发展已经逐渐形成了一个阶段性的…",
+      "date": "2026 年 12 月 22 日",
+      "time": "09:14 GMT",
       "tags": [
         "AI",
-        "科技",
-        "中国",
         "RSS"
       ],
-      "originalUrl": "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html",
+      "originalUrl": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
       "points": [
-        "报道聚焦“AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、中国 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“地平线苏治中：如何做好端侧具身智能”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、中国 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、中国 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "shu-ji-ai",
+      "id": "claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you",
       "rank": "06",
-      "title": "解读丨从数字世界到物理世界，手机AI还差多远？",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "寻找AI走向物理世界的路径，成为手机厂商的下一步方向。 作者 | 王 亮 编辑 | 马广宇 过去一年，手机行业围绕AI的竞争，正在从让手机变得更“聪明”，转向让AI真正替用户完成任务。在这一段时间内，苹果、华为、vivo、荣耀等手机厂商纷纷加码AI助手，试图重新定义人与手机的交互方式。 反过来看，这场竞争背后，是手机厂商对下一代智能终端的不同想象：AI究竟应…",
-      "date": "2026 年 12 月 21 日",
-      "time": "02:21 GMT",
-      "tags": [
-        "AI",
-        "RSS"
-      ],
-      "originalUrl": "https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html",
-      "points": [
-        "报道聚焦“解读丨从数字世界到物理世界，手机AI还差多远？”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-musk-and-ai",
-      "rank": "07",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervi…",
-      "date": "2026 年 12 月 22 日",
-      "time": "06:33 GMT",
-      "tags": [
-        "AI",
-        "RSS"
-      ],
-      "originalUrl": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "points": [
-        "报道聚焦“Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "openai-he-zuo-kai-fang-xin-mo-xing-gpt-ada",
-      "rank": "08",
-      "title": "OpenAI向合作伙伴开放新模型GPT-Ada",
-      "source": "新华网",
-      "badge": "AI",
-      "summary": "OpenAI向合作伙伴开放新模型GPT-Ada 新华网 6年读博，被GPT-Ada周末超车 36Kr OpenAI攻破英伟达CUDA护城河！GPT-Ada让AMD性价比达GB300两倍 硬件成本降幅达72% 驱动之家 AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大 爱范儿 从仿真启动Linux 看，AI 设计芯片核心的思路变了|GPT-A…",
-      "date": "2026 年 12 月 22 日",
-      "time": "05:27 GMT",
-      "tags": [
-        "AI",
-        "科技",
-        "新华网"
-      ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FYmVBY09LbVFDVkVUWm1CZ3FOek5GUFoyck1CQTByYnJPLVhsTk5jbGlCRGdhMUtYbFZvbThHODFJMTNWV0dRNXNmWTVIc0VUVlEyUk1xVWwtVy1PaTZXX2ttYjBlN2U1V2VKendoZVZBZFppUmswQUNXeXoydw?oc=5",
-      "points": [
-        "报道聚焦“OpenAI向合作伙伴开放新模型GPT-Ada”，核心信息来自 新华网 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、新华网 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、科技、新华网 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、新华网 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "zhi-ji-guan-zhi-jing-zheng",
-      "rank": "09",
-      "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "source": "RSS",
       "badge": "RSS",
-      "summary": "同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。 12月17日，全新智己LS9 2.0正式上市，起售价31.98万元，较一周前公布的预售权益价低了2万元。 雷峰网了解到，在这款大六座增程SUV上，全线控底盘、三颗激光雷达、英伟达Thor辅助驾驶芯…",
-      "date": "2026 年 12 月 21 日",
-      "time": "09:09 GMT",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appea…",
+      "date": "2026 年 12 月 23 日",
+      "time": "05:49 GMT",
       "tags": [
         "RSS"
       ],
-      "originalUrl": "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+      "originalUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "points": [
-        "报道聚焦“对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？”，核心信息来自 RSS 的公开报道。",
+        "报道聚焦“Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you”，核心信息来自 RSS 的公开报道。",
         "从关键词看，这条新闻主要关联 RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
@@ -208,27 +136,97 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "openai-fa-bu-gpt-ada-1-7200",
-      "rank": "10",
-      "title": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
-      "source": "ThePaper.cn",
+      "id": "20-ai-biao-20-xing-ye-fa-bu-she-physissilicon",
+      "rank": "07",
+      "title": "20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon",
+      "source": "RSS",
       "badge": "AI",
-      "summary": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万 ThePaper.cn",
+      "summary": "基于与多家芯片公司的合作，逆矩阵正式发布 PhysisSilicon，一套基于世界模型、面向半导体器件设计与仿真的递归自我改进（RSI）框架。在逆矩阵看来，世界模型的等号右边是物理AI，而非单单只是具身智能。 物理 AI 基座模型能够成为跨越不同物理场景的通用引擎。 从具身智能中的灵巧操作，到半导体器件中精确的电学响应预测，模型从真实世界中学到的物理先验，有…",
       "date": "2026 年 12 月 22 日",
-      "time": "04:28 GMT",
+      "time": "05:47 GMT",
       "tags": [
         "AI",
         "科技",
-        "ThePaper.cn"
+        "RSS"
       ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yR1c0RFU2ZFVIS1BnaHFUOGdDdmJ3aVh6YklPRGk3azl5bUdSVHhJWC1sZWFxb0NYQUpnUkRHbHlnb3E3N3VZZkVjamlpTmVVdWVKSEJyelUtNGU5cUo1QQ?oc=5",
+      "originalUrl": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
       "points": [
-        "报道聚焦“刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万”，核心信息来自 ThePaper.cn 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、ThePaper.cn 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、ThePaper.cn 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、ThePaper.cn 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "kimi-k3-2-flash-ai-zhi-neng-kimi-k3-1-pro-zhi-neng-mei-gpt-6-3-astra",
+      "rank": "08",
+      "title": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "IT之家 12 月 23 日消息，根据 Artificial Analysis 机构公布的最新评测数据，在智能指数基准中， 月之暗面旗下 Kimi K3.2 Flash 模型（max） 达到 43 分，与旗舰 Kimi K3.1 Pro 模型持平。 从横向对比看，这一成绩与 MiniMax-M4（最高档 43 分）相当，比 DeepSeek V4.1 Fla…",
+      "date": "2026 年 12 月 23 日",
+      "time": "05:33 GMT",
+      "tags": [
+        "AI",
+        "科技",
+        "RSS"
+      ],
+      "originalUrl": "https://www.ithome.com/1/046/186.htm",
+      "points": [
+        "报道聚焦“Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "zhong-guo-ai-qi-ye-xin-mo-xing-guo-chan",
+      "rank": "09",
+      "title": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片",
+      "source": "RFI",
+      "badge": "AI",
+      "summary": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片 RFI Kimi Flash模型终于来了，比K3便宜九成，月之暗面迎战DeepSeek 观察者网 从200万字到4分钱，Kimi 的杨植麟变了 36Kr Kimi发布K3.2 Flash，定价对齐DeepSeek V4.1 Flash并展示多模态与多智能体能力 虎嗅网 Kimi输出价压到8元 国产芯片只接…",
+      "date": "2026 年 12 月 22 日",
+      "time": "17:03 GMT",
+      "tags": [
+        "AI",
+        "科技",
+        "中国",
+        "RFI"
+      ],
+      "originalUrl": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQRGxsSkEzNUl6MmdORGZ6cVc4MWlKVkZVbUxaMVUzTExhZHdQNm1sWDdUd3NGenM3blFQck1FSE5BY09QbUNTRjJSYXU4blpyZ3RpZlNOS29tZS01YVJlb2pyaGhqRGEtWnhiOW8zazNwdnByQXJfNWRJNnBrT21wYV9wTjdRU3V3X0lNUlFxMVhwUXB3TkI1azhLOWJQYktUbGl4SVJpYnVqWWIzUTNqWFpMY0lCTHVyY1A3anpKMXhpVkxQbDFfZGVaVzNVSTdKVDRIalc1NmhPZklnLWtyal93M2pHcmJhSW9EeFN4T3NGSlpmcFJaRUZBYk9uazRwME9ZQ18zYm5STnZGTTJXcjBMUGNGb3lWM0huQ3dXeDlJU0Vub3RjalBTTFBLMXNTUjY4cHVjcEtpbkd5ZUZWU3hrcFBwd19wbGs2VXVMRTNCbXZUSXBRa1dmVDVMSy1Od3c?oc=5",
+      "points": [
+        "报道聚焦“中国AI企业“月之暗面”推出新模型 称可适配国产芯片”，核心信息来自 RFI 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、中国 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、科技、中国 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、中国 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "anthropic-claude-5-6-ai",
+      "rank": "10",
+      "title": "Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "IT之家 12 月 23 日消息，科技媒体 Notebookcheck 昨日（12 月 22 日）发布博文，报道称 Anthropic 近日更新了结构化输出（Structured Outputs）文档， Claude 5.6 不再保证 JSON 输出，失败的请求照样收费。 根据文档表述，在 Claude 5.5 后续模型上，输出可能无法匹配开发者预设的模式。…",
+      "date": "2026 年 12 月 23 日",
+      "time": "03:00 GMT",
+      "tags": [
+        "AI",
+        "科技",
+        "RSS"
+      ],
+      "originalUrl": "https://www.ithome.com/1/046/092.htm",
+      "points": [
+        "报道聚焦“Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     }
   ]
 }
