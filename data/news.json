@@ -1,29 +1,27 @@
 {
-  "updatedAt": "2026 年 12 月 25 日",
+  "updatedAt": "2026 年 12 月 26 日",
   "items": [
     {
-      "id": "2026-guo-da-ke-ji-xin-wen-ren-xing-xin-ai-shu-ti",
+      "id": "da-mo-xing-fang-an-quan",
       "rank": "01",
-      "title": "2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等",
+      "title": "大语言模型会在患者抵触时放弃安全医疗建议",
       "source": "RSS",
       "badge": "AI",
-      "summary": "IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。 入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶尖智慧的成果。 美国 Arc 研究所与英伟达…",
+      "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们…",
       "date": "2026 年 12 月 25 日",
-      "time": "02:07 GMT",
+      "time": "07:10 GMT",
       "tags": [
         "AI",
-        "科技",
-        "国际",
         "RSS"
       ],
-      "originalUrl": "https://www.ithome.com/1/047/302.htm",
+      "originalUrl": "https://www.solidot.org/story?sid=86253",
       "points": [
-        "报道聚焦“2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、国际 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“大语言模型会在患者抵触时放弃安全医疗建议”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、国际 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、国际 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
       "id": "claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you",
@@ -32,8 +30,8 @@
       "source": "RSS",
       "badge": "RSS",
       "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appea…",
-      "date": "2026 年 12 月 25 日",
-      "time": "05:44 GMT",
+      "date": "2026 年 12 月 26 日",
+      "time": "05:39 GMT",
       "tags": [
         "RSS"
       ],
@@ -47,8 +45,30 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "jing",
+      "id": "ai-jing-an-quan-96",
       "rank": "03",
+      "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "IT之家 12 月 26 日消息，据外媒 Neowin 报道，当地时间 24 日，同行评审学术期刊《科学》刊登了一项研究。研究人员测试了谷歌、OpenAI 和 Anthropic 等公司旗下的 13 款 AI 模型。医生警告，患者一旦提出异议，AI 聊天机器人往往就会 放弃原本安全的医疗建议 ，哪怕患者面临生命危险。 研究团队设计了 30 个模拟就医场景，例…",
+      "date": "2026 年 12 月 25 日",
+      "time": "23:40 GMT",
+      "tags": [
+        "AI",
+        "RSS"
+      ],
+      "originalUrl": "https://www.ithome.com/1/047/774.htm",
+      "points": [
+        "报道聚焦“研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "jing",
+      "rank": "04",
       "title": "循环神经网络又要回来了",
       "source": "RSS",
       "badge": "AI",
@@ -70,32 +90,31 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "idc-2026-zhong-guo-ai-yun-shi-chang-mo-609-7-zeng-zhang-123",
-      "rank": "04",
-      "title": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+      "id": "openai-ai-ri-8",
+      "rank": "05",
+      "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
       "source": "RSS",
       "badge": "AI",
-      "summary": "IT之家 12 月 25 日消息，国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示， 2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123% 。IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元，2026 年至 2030 年复合年增长率（CAGR）为 57.0%…",
+      "summary": "IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于…",
       "date": "2026 年 12 月 25 日",
-      "time": "03:13 GMT",
+      "time": "23:24 GMT",
       "tags": [
         "AI",
-        "科技",
-        "财经",
-        "中国"
+        "中国",
+        "RSS"
       ],
-      "originalUrl": "https://www.ithome.com/1/047/335.htm",
+      "originalUrl": "https://www.ithome.com/1/047/771.htm",
       "points": [
-        "报道聚焦“IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、财经 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“OpenAI AI 额度二次重置最迟北京时间明日 8 时落地”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、中国、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、财经 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、财经 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、中国、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、中国、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
       "id": "anthropic-xin-mo-xing-shu-ti",
-      "rank": "05",
+      "rank": "06",
       "title": "Anthropic 新模型拒绝回答数学问题",
       "source": "RSS",
       "badge": "RSS",
@@ -115,53 +134,52 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "hugging-face-ceo-mei-guo-kai-yuan-ai-biao",
-      "rank": "06",
-      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头",
+      "id": "guo-guo-ai-ji-neng-ren",
+      "rank": "07",
+      "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
       "source": "RSS",
       "badge": "AI",
-      "summary": "IT之家 12 月 25 日消息，当地时间 23 日，据美媒 Semafor 报道，一批支持开源 AI 的研究人员、企业和非营利组织 尝试在华盛顿组建联盟，为即将到来的 AI 政策博弈做准备 。他们预计，围绕 AI 监管的政治较量可能持续相当长时间。 参与者将讨论如何向新一届国会议员介绍开源 AI，阻止他们认为不合理的监管提案，并推动自己的替代方案。与此同时…",
-      "date": "2026 年 12 月 25 日",
-      "time": "01:20 GMT",
+      "summary": "IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。他在致辞中指出，新技术有望给世界带来一场 深远程度远超以往 的变革。“新技术的潜力几乎无穷无尽，既能带来巨大的福祉，也可能造成极大的危害。” 他提到，圣诞节的故事毕竟也在提醒人们，人类并非完美无缺。自己在走访英国各地及世…",
+      "date": "2026 年 12 月 26 日",
+      "time": "00:12 GMT",
       "tags": [
         "AI",
-        "国际",
         "RSS"
       ],
-      "originalUrl": "https://www.ithome.com/1/047/275.htm",
+      "originalUrl": "https://www.ithome.com/1/047/780.htm",
       "points": [
-        "报道聚焦“Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、国际、RSS 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、国际、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、国际、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "openai-skydive-already-has-a-free-open-source-alternative-and-it-works-w",
-      "rank": "07",
-      "title": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini",
-      "source": "XDA",
+      "id": "openai-40-mei-ai-zhang-deepseek-zhi-neng-ren-ai-da-mo-xing-gong-si-kai-m",
+      "rank": "08",
+      "title": "OpenAI年薪40万美元招AI院长，DeepSeek、月之暗面相继招揽具身智能人才...AI边界外溢下，大模型公司开始研究模型之外的世界",
+      "source": "www.doit.com.cn",
       "badge": "AI",
-      "summary": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini XDA",
-      "date": "2026 年 12 月 24 日",
-      "time": "12:30 GMT",
+      "summary": "OpenAI年薪40万美元招AI院长，DeepSeek、月之暗面相继招揽具身智能人才...AI边界外溢下，大模型公司开始研究模型之外的世界 www.doit.com.cn",
+      "date": "2026 年 12 月 25 日",
+      "time": "10:41 GMT",
       "tags": [
         "AI",
-        "XDA"
+        "www.doit.com.cn"
       ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHVCalBLcWVkNGtHeUdoQVpoTlAyQy0xUUhaSEx6bkFiZUE2QnVaa21lWW1tWXBncW1maWVhTmFJVGhQUzgwYkVBeEhzaWN1ZThITHpFNEJoNHQ1Sk1zeUREU0VKM21KOXhxTkRIX05OUGZ6T1VBZ1FlVHZtNzZueXRDSVdlMllZaDM3WDlsUElOUEdHU25pME9WZjdJVmZOT1BWcS1ReGE2WEZFemFmZk4wS2pCc05HamFPZTdpZGc?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtM203Tktfa1dOZFE0Nmc2SVFHZkFaNmZrX0N3WnA5TTljN082NnVTUDEtUzlobTVpMWZWb2JoQnlzZ21SdHFSRUtuME9lN1JjVUlHS1lnRXB3LXM?oc=5",
       "points": [
-        "报道聚焦“OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini”，核心信息来自 XDA 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、XDA 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“OpenAI年薪40万美元招AI院长，DeepSeek、月之暗面相继招揽具身智能人才...AI边界外溢下，大模型公司开始研究模型之外的世界”，核心信息来自 www.doit.com.cn 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、www.doit.com.cn 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、XDA 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、XDA 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、www.doit.com.cn 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、www.doit.com.cn 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
       "id": "joint-statement-on-transition-to-post-quantum-cryptography",
-      "rank": "08",
+      "rank": "09",
       "title": "Joint statement on transition to post-quantum cryptography",
       "source": "RSS",
       "badge": "AI",
@@ -182,48 +200,27 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "openai-anthropic-da-mo-xing-gong-si-ai-an-quan-zhong",
-      "rank": "09",
-      "title": "从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心",
-      "source": "36Kr",
-      "badge": "AI",
-      "summary": "从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心 36Kr",
-      "date": "2026 年 12 月 24 日",
-      "time": "08:26 GMT",
-      "tags": [
-        "AI",
-        "36Kr"
-      ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15TzlKR0F2VWpfOXhEaU1uWEpVYVRwTlR1SnFXYjhsMEJFTkhBV05tU2lkdXc1c2J0RS1iOEpvWGZLbGZhTEY0TXJld1JZNTRr?oc=5",
-      "points": [
-        "报道聚焦“从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心”，核心信息来自 36Kr 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、36Kr 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、36Kr 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、36Kr 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "fa-bu-hy4-1-flash-mo-xing",
+      "id": "ke-shu-ju-claude-ai-shu-ju-xing",
       "rank": "10",
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
       "source": "RSS",
       "badge": "AI",
-      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看",
-      "date": "2026 年 12 月 25 日",
-      "time": "00:49 GMT",
+      "summary": "IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文， 提醒用户在科研领域谨慎使用 Claude Opus 模型。 IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。 推文内容称…",
+      "date": "2026 年 12 月 26 日",
+      "time": "01:26 GMT",
       "tags": [
         "AI",
+        "科技",
         "RSS"
       ],
-      "originalUrl": "https://sspai.com/post/121513",
+      "originalUrl": "https://www.ithome.com/1/047/794.htm",
       "points": [
-        "报道聚焦“派早报：腾讯混元发布 Hy4.1 flash 模型等”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     }
   ]
 }
