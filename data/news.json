@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026 年 12 月 26 日",
+  "updatedAt": "2026 年 12 月 27 日",
   "items": [
     {
       "id": "da-mo-xing-fang-an-quan",
@@ -30,8 +30,8 @@
       "source": "RSS",
       "badge": "RSS",
       "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appea…",
-      "date": "2026 年 12 月 26 日",
-      "time": "05:39 GMT",
+      "date": "2026 年 12 月 27 日",
+      "time": "05:29 GMT",
       "tags": [
         "RSS"
       ],
@@ -45,76 +45,8 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "ai-jing-an-quan-96",
-      "rank": "03",
-      "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "IT之家 12 月 26 日消息，据外媒 Neowin 报道，当地时间 24 日，同行评审学术期刊《科学》刊登了一项研究。研究人员测试了谷歌、OpenAI 和 Anthropic 等公司旗下的 13 款 AI 模型。医生警告，患者一旦提出异议，AI 聊天机器人往往就会 放弃原本安全的医疗建议 ，哪怕患者面临生命危险。 研究团队设计了 30 个模拟就医场景，例…",
-      "date": "2026 年 12 月 25 日",
-      "time": "23:40 GMT",
-      "tags": [
-        "AI",
-        "RSS"
-      ],
-      "originalUrl": "https://www.ithome.com/1/047/774.htm",
-      "points": [
-        "报道聚焦“研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "jing",
-      "rank": "04",
-      "title": "循环神经网络又要回来了",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系…",
-      "date": "2026 年 12 月 23 日",
-      "time": "15:16 GMT",
-      "tags": [
-        "AI",
-        "科技",
-        "RSS"
-      ],
-      "originalUrl": "https://www.solidot.org/story?sid=86241",
-      "points": [
-        "报道聚焦“循环神经网络又要回来了”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "openai-ai-ri-8",
-      "rank": "05",
-      "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于…",
-      "date": "2026 年 12 月 25 日",
-      "time": "23:24 GMT",
-      "tags": [
-        "AI",
-        "中国",
-        "RSS"
-      ],
-      "originalUrl": "https://www.ithome.com/1/047/771.htm",
-      "points": [
-        "报道聚焦“OpenAI AI 额度二次重置最迟北京时间明日 8 时落地”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、中国、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、中国、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、中国、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
       "id": "anthropic-xin-mo-xing-shu-ti",
-      "rank": "06",
+      "rank": "03",
       "title": "Anthropic 新模型拒绝回答数学问题",
       "source": "RSS",
       "badge": "RSS",
@@ -134,30 +66,8 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "guo-guo-ai-ji-neng-ren",
-      "rank": "07",
-      "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。他在致辞中指出，新技术有望给世界带来一场 深远程度远超以往 的变革。“新技术的潜力几乎无穷无尽，既能带来巨大的福祉，也可能造成极大的危害。” 他提到，圣诞节的故事毕竟也在提醒人们，人类并非完美无缺。自己在走访英国各地及世…",
-      "date": "2026 年 12 月 26 日",
-      "time": "00:12 GMT",
-      "tags": [
-        "AI",
-        "RSS"
-      ],
-      "originalUrl": "https://www.ithome.com/1/047/780.htm",
-      "points": [
-        "报道聚焦“英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
       "id": "openai-40-mei-ai-zhang-deepseek-zhi-neng-ren-ai-da-mo-xing-gong-si-kai-m",
-      "rank": "08",
+      "rank": "04",
       "title": "OpenAI年薪40万美元招AI院长，DeepSeek、月之暗面相继招揽具身智能人才...AI边界外溢下，大模型公司开始研究模型之外的世界",
       "source": "www.doit.com.cn",
       "badge": "AI",
@@ -179,7 +89,7 @@
     },
     {
       "id": "joint-statement-on-transition-to-post-quantum-cryptography",
-      "rank": "09",
+      "rank": "05",
       "title": "Joint statement on transition to post-quantum cryptography",
       "source": "RSS",
       "badge": "AI",
@@ -200,27 +110,114 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "ke-shu-ju-claude-ai-shu-ju-xing",
-      "rank": "10",
-      "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
-      "source": "RSS",
+      "id": "openai-voyager-kai-fang-fa-bu-da-mo-xing-gpt-ada",
+      "rank": "06",
+      "title": "OpenAI推Voyager计划，开放未发布大模型GPT-Ada",
+      "source": "ThePaper.cn",
       "badge": "AI",
-      "summary": "IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文， 提醒用户在科研领域谨慎使用 Claude Opus 模型。 IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。 推文内容称…",
+      "summary": "OpenAI推Voyager计划，开放未发布大模型GPT-Ada ThePaper.cn",
       "date": "2026 年 12 月 26 日",
-      "time": "01:26 GMT",
+      "time": "00:07 GMT",
       "tags": [
         "AI",
-        "科技",
-        "RSS"
+        "ThePaper.cn"
       ],
-      "originalUrl": "https://www.ithome.com/1/047/794.htm",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zemRvTXZsWk1yRnhqR3RlWEU5aUQ4dzhPMnZUNENSb3FZLWVzQTR3ZzVNejB2aHU0SGc2aEdWb1VJbjhPWnFEOTNPenIzeGtqa2NpRExiX2o4WVE1ZWJBaQ?oc=5",
       "points": [
-        "报道聚焦“被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“OpenAI推Voyager计划，开放未发布大模型GPT-Ada”，核心信息来自 ThePaper.cn 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、ThePaper.cn 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、ThePaper.cn 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、ThePaper.cn 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "fa-bu-hy4-1-flash-mo-xing",
+      "rank": "07",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看",
+      "date": "2026 年 12 月 25 日",
+      "time": "00:49 GMT",
+      "tags": [
+        "AI",
+        "RSS"
+      ],
+      "originalUrl": "https://sspai.com/post/121513",
+      "points": [
+        "报道聚焦“派早报：腾讯混元发布 Hy4.1 flash 模型等”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "deepseek-minimax-zhi-xin-shu-guo-chan-da-mo-xing-kai-fa",
+      "rank": "08",
+      "title": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法”",
+      "source": "搜狐网",
+      "badge": "AI",
+      "summary": "DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法” 搜狐网",
+      "date": "2026 年 12 月 25 日",
+      "time": "12:03 GMT",
+      "tags": [
+        "AI",
+        "搜狐网"
+      ],
+      "originalUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjE3ZkNyTTlBZEJiR1VnejFLN3dWc284XzFuYWlZNGFTckFGQUFqRUdxZk83NFgzcHNVRWFZR20yX3p1WklQV1N0bmdSTFJKNXlPR0Ryc2p1bTYtRDY3NzhSdFJHRk1pdlNCdUpDZ0NBbmdPMjRmeE1Kc0hibWgtTFpGWGk2amJxZHFOMQ?oc=5",
+      "points": [
+        "报道聚焦“DeepSeek、MiniMax、智谱等密集上新，万亿参数后，国产大模型开始“做减法””，核心信息来自 搜狐网 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、搜狐网 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、搜狐网 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、搜狐网 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "openai-models-are-coming-to-google-cloud",
+      "rank": "09",
+      "title": "OpenAI models are coming to Google Cloud",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.",
+      "date": "2026 年 10 月 21 日",
+      "time": "12:00 GMT",
+      "tags": [
+        "AI",
+        "RSS"
+      ],
+      "originalUrl": "https://openai.com/index/openai-models-google-cloud",
+      "points": [
+        "报道聚焦“OpenAI models are coming to Google Cloud”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "quoting-sholto-douglas-anthropic",
+      "rank": "10",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our intern…",
+      "date": "2026 年 12 月 27 日",
+      "time": "05:29 GMT",
+      "tags": [
+        "AI",
+        "RSS"
+      ],
+      "originalUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "points": [
+        "报道聚焦“Quoting Sholto Douglas, Anthropic”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     }
   ]
 }
