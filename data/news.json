@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026 年 12 月 28 日",
+  "updatedAt": "2026 年 12 月 29 日",
   "items": [
     {
-      "id": "science-xin-fa-ai-da-fang",
+      "id": "grok-4-8-zhi-neng-shu-gemini-4-neon-quan-qiu-ai",
       "rank": "01",
-      "title": "《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议",
+      "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
       "source": "RSS",
       "badge": "AI",
-      "summary": "IT之家 12 月 28 日消息，哈佛医学院、康奈尔大学威尔医学院等机构于当地时间 12 月 24 日在《Science》发表研究， 发现 AI 大模型在患者抗拒的情况下，大概率会放弃安全医疗建议 。 论文称，目前约三分之一的美国成年人使用 AI 聊天机器人获取健康信息，每周有超过 3 亿人向 ChatGPT 提出与健康相关的问题。然而，患者即便在 AI 生…",
-      "date": "2026 年 12 月 28 日",
-      "time": "03:26 GMT",
+      "summary": "IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文， 爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。 IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称。消息源称 SpaceXSI（前身为…",
+      "date": "2026 年 12 月 29 日",
+      "time": "02:27 GMT",
       "tags": [
         "AI",
         "国际",
         "RSS"
       ],
-      "originalUrl": "https://www.ithome.com/1/048/355.htm",
+      "originalUrl": "https://www.ithome.com/1/048/890.htm",
       "points": [
-        "报道聚焦“《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议”，核心信息来自 RSS 的公开报道。",
+        "报道聚焦“曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI”，核心信息来自 RSS 的公开报道。",
         "从关键词看，这条新闻主要关联 AI、国际、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
@@ -25,36 +25,14 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、国际、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "da-mo-xing-fang-an-quan",
-      "rank": "02",
-      "title": "大语言模型会在患者抵触时放弃安全医疗建议",
-      "source": "RSS",
-      "badge": "AI",
-      "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们…",
-      "date": "2026 年 12 月 25 日",
-      "time": "07:10 GMT",
-      "tags": [
-        "AI",
-        "RSS"
-      ],
-      "originalUrl": "https://www.solidot.org/story?sid=86253",
-      "points": [
-        "报道聚焦“大语言模型会在患者抵触时放弃安全医疗建议”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
       "id": "claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you",
-      "rank": "03",
+      "rank": "02",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "source": "RSS",
       "badge": "RSS",
       "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appea…",
-      "date": "2026 年 12 月 28 日",
-      "time": "05:59 GMT",
+      "date": "2026 年 12 月 29 日",
+      "time": "06:56 GMT",
       "tags": [
         "RSS"
       ],
@@ -68,119 +46,96 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "anthropic-xin-mo-xing-shu-ti",
+      "id": "mo-xing-7-ai-zuo-openai-anthropic-an-quan-ti",
+      "rank": "03",
+      "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
+      "source": "RSS",
+      "badge": "AI",
+      "summary": "IT之家 12 月 29 日消息，路透社昨日（12 月 28 日）发布博文，一批来自大型人工智能（AI）公司的研究人员，近日通过法庭文件首次较为具体地披露了公司内部的安全隐患。 他们指称，OpenAI、Anthropic 等公司为推进产品发布，存在简化安全审查、放宽内部标准的做法。两家公司对这些指控大体予以否认。 该诉讼由罗德岛、肯塔基、新罕布什尔和新墨西哥…",
+      "date": "2026 年 12 月 29 日",
+      "time": "06:14 GMT",
+      "tags": [
+        "AI",
+        "RSS"
+      ],
+      "originalUrl": "https://www.ithome.com/1/049/045.htm",
+      "points": [
+        "报道聚焦““最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "wen-ti-gong-si-ce-ji",
       "rank": "04",
-      "title": "Anthropic 新模型拒绝回答数学问题",
+      "title": "台积电回应涨价传闻：不评论价格问题，公司定价为策略导向，而非机会导向",
       "source": "RSS",
-      "badge": "RSS",
-      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Li…",
-      "date": "2026 年 12 月 24 日",
-      "time": "16:22 GMT",
+      "badge": "财经",
+      "summary": "IT之家 12 月 29 日消息， 台媒经济日报 12 月 28 日援引业界消息报道 ，2027 年台积电先进制程报价将调升 5%~10%，若客户提出超出原先承诺产量的额外 HPC（高性能计算）订单，可能有更高的附加费用。 对此，台积电今日回复第一财经记者称， 不评论价格问题，公司定价为策略导向，而非机会导向，会持续与客户紧密合作以提供价值 。 IT之家注意…",
+      "date": "2026 年 12 月 29 日",
+      "time": "05:37 GMT",
       "tags": [
+        "财经",
         "RSS"
       ],
-      "originalUrl": "https://www.solidot.org/story?sid=86251",
+      "originalUrl": "https://www.ithome.com/1/049/014.htm",
       "points": [
-        "报道聚焦“Anthropic 新模型拒绝回答数学问题”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 RSS 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“台积电回应涨价传闻：不评论价格问题，公司定价为策略导向，而非机会导向”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 财经、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 财经、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 财经、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "zhi-zhi-zhi-xing-he-zuo-ji-ai-l4-ai",
+      "id": "ai-ji-chu-she-gpu-mtt-s6000-fa-bu",
       "rank": "05",
-      "title": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案",
+      "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
       "source": "RSS",
       "badge": "AI",
-      "summary": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。 IT之家注： 极睿智芯是小鹏集团旗下芯片业务对外商业化的主体 ，专注于大模型端侧推理，致力于成为全球领先的 AI 推理芯片及…",
-      "date": "2026 年 12 月 28 日",
-      "time": "00:52 GMT",
+      "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减…",
+      "date": "2026 年 12 月 29 日",
+      "time": "02:51 GMT",
       "tags": [
         "AI",
-        "科技",
-        "国际",
         "RSS"
       ],
-      "originalUrl": "https://www.ithome.com/1/048/293.htm",
+      "originalUrl": "https://www.ithome.com/1/048/908.htm",
       "points": [
-        "报道聚焦“小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、国际 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、RSS 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、国际 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、国际 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "google-restricts-cryptography-research-on-gemini-joining-anthropic-and-o",
+      "id": "google-bans-use-of-gemini-to-crack-encryption-following-openai-and-anthr",
       "rank": "06",
-      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
-      "source": "Business Insider",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "source": "The Hacker News",
       "badge": "AI",
-      "summary": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI Business Insider",
-      "date": "2026 年 12 月 27 日",
-      "time": "19:34 GMT",
-      "tags": [
-        "AI",
-        "Business Insider"
-      ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5",
-      "points": [
-        "报道聚焦“Google restricts cryptography research on Gemini, joining Anthropic and OpenAI”，核心信息来自 Business Insider 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、Business Insider 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、Business Insider 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、Business Insider 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "best-of-2026-spacexai-s-grok-4-5-undercuts-anthropic-and-openai-on-codin",
-      "rank": "07",
-      "title": "Best of 2026: SpaceXAI’s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing",
-      "source": "DevOps.com",
-      "badge": "AI",
-      "summary": "Best of 2026: SpaceXAI’s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing DevOps.com",
-      "date": "2026 年 12 月 27 日",
-      "time": "20:15 GMT",
-      "tags": [
-        "AI",
-        "DevOps.com"
-      ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
-      "points": [
-        "报道聚焦“Best of 2026: SpaceXAI’s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing”，核心信息来自 DevOps.com 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、DevOps.com 等方向，适合继续跟踪后续进展。",
-        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
-      ],
-      "background": "这条新闻发生在 AI、DevOps.com 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、DevOps.com 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
-    },
-    {
-      "id": "crypto-morning-brief-google-introduces-cryptographic-security-measures-f",
-      "rank": "08",
-      "title": "Crypto Morning Brief: Google introduces cryptographic security measures for Gemini, OpenAI and Anthropic ramp up securi…",
-      "source": "深潮TechFlow",
-      "badge": "AI",
-      "summary": "Crypto Morning Brief: Google introduces cryptographic security measures for Gemini, OpenAI and Anthropic ramp up securi… 深潮TechFlow",
+      "summary": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic The Hacker News",
       "date": "2026 年 12 月 28 日",
-      "time": "02:02 GMT",
+      "time": "15:47 GMT",
       "tags": [
         "AI",
-        "深潮TechFlow"
+        "The Hacker News"
       ],
-      "originalUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcmpoU1pDSjc2Qm1IQTRONkZ2cWp0RkcwTlZXb0FPVWdERHdWWGVvMHlKT3pDOHdzaU00bmozTVB3WUF4RmZnYXpoV1RVbGtLZHg3UWE3R2JBTnJPV0pjelg3d2RXU0pwS3Z5QVhLQUVxb1JlZERveTNpUHFwUE1QU1l4c3BaQmJacE1aekhOeW9tS19iMVhlSkszNGdRQzdBcUU0S2VOU2RTN2xod3JoWjNKZldvdw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdkIzOTZtZVNKNDNGZHlUN0tUVUFtRHRwaWRrOWU2eHEzeGY4NmNYSUkxMHZocHVsMWxJZEsyWS1ZNEVHN0JaMklwSFg5WUVYYXNYV3gzSVdxcHBZSkVfVTNtVEVudEs1MS02UmpUb3djdUlRdE9iX2pDcE01QQ?oc=5",
       "points": [
-        "报道聚焦“Crypto Morning Brief: Google introduces cryptographic security measures for Gemini, OpenAI and Anthropic ramp up securi…”，核心信息来自 深潮TechFlow 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、深潮TechFlow 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic”，核心信息来自 The Hacker News 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、The Hacker News 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、深潮TechFlow 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、深潮TechFlow 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、The Hacker News 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、The Hacker News 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
       "id": "joint-statement-on-transition-to-post-quantum-cryptography",
-      "rank": "09",
+      "rank": "07",
       "title": "Joint statement on transition to post-quantum cryptography",
       "source": "RSS",
       "badge": "AI",
@@ -201,27 +156,73 @@
       "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     },
     {
-      "id": "bu-xin-ye-mo-ji-ren-da-he-zuo",
-      "rank": "10",
-      "title": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
+      "id": "zhi-glm-4-6-da-mo-xing-kai-yuan-ji-quan",
+      "rank": "08",
+      "title": "智谱GLM-4.6大模型开源解析：技术突破与生态价值全览",
+      "source": "Baidu AI Cloud",
+      "badge": "AI",
+      "summary": "智谱GLM-4.6大模型开源解析：技术突破与生态价值全览 Baidu AI Cloud",
+      "date": "2026 年 12 月 28 日",
+      "time": "16:43 GMT",
+      "tags": [
+        "AI",
+        "Baidu AI Cloud"
+      ],
+      "originalUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WNTlyZnZoX2JpZ1pRYUc1MG1mclEwbkczNEpiMFNzZXZIVkk0allEamRzdnZPMXZoOENmZkFDUzZNck5ybFFoQzFTanRDbllWYmpudDBqS3BybGs?oc=5",
+      "points": [
+        "报道聚焦“智谱GLM-4.6大模型开源解析：技术突破与生态价值全览”，核心信息来自 Baidu AI Cloud 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、Baidu AI Cloud 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、Baidu AI Cloud 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、Baidu AI Cloud 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "ai-zhi-neng",
+      "rank": "09",
+      "title": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能",
       "source": "RSS",
       "badge": "AI",
-      "summary": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。 小鹏集团董事长、CEO 何小鹏随后发文补充： 2027 年开始，小鹏会从原来以 2C 硬件为主的商业模式， 积极进入到 2C…",
+      "summary": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 28 日）在 X 平台发布推文 ，反驳投资人纳瓦尔 · 拉维坎特（Naval Ravikant）关于 AI 的“赢家通吃”理论。 他写道，第一个达到 ASI（人工超级智能）的一方，会借助它保持自己的唯一性： 若是国家，是为了不让对手得到； 若是安全实验室，是为了不…",
+      "date": "2026 年 12 月 29 日",
+      "time": "02:11 GMT",
+      "tags": [
+        "AI",
+        "财经",
+        "国际",
+        "RSS"
+      ],
+      "originalUrl": "https://www.ithome.com/1/048/873.htm",
+      "points": [
+        "报道聚焦“马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能”，核心信息来自 RSS 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、财经、国际 等方向，适合继续跟踪后续进展。",
+        "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
+      ],
+      "background": "这条新闻发生在 AI、财经、国际 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、财经、国际 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+    },
+    {
+      "id": "ju-ren-gong-zhi-neng-xing",
+      "rank": "10",
+      "title": "英伟达据悉正在对负责测试其人工智能芯片的一个核心部门进行组织架构调整",
+      "source": "东方财富",
+      "badge": "AI",
+      "summary": "英伟达据悉正在对负责测试其人工智能芯片的一个核心部门进行组织架构调整 东方财富",
       "date": "2026 年 12 月 28 日",
-      "time": "03:00 GMT",
+      "time": "10:16 GMT",
       "tags": [
         "AI",
         "科技",
-        "RSS"
+        "东方财富"
       ],
-      "originalUrl": "https://www.ithome.com/1/048/335.htm",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmUk50aHNTWWRaUjJVb2ZKU01FUV9VOW1YTWtQdi11ME1rWW1RdUZ4Z0tmNlVRaW1DamNyRE9nV0pXYlRoc244X2hzNThza2hxX1hNVUNmMWhYVG11SHpGMQ?oc=5",
       "points": [
-        "报道聚焦“何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例”，核心信息来自 RSS 的公开报道。",
-        "从关键词看，这条新闻主要关联 AI、科技、RSS 等方向，适合继续跟踪后续进展。",
+        "报道聚焦“英伟达据悉正在对负责测试其人工智能芯片的一个核心部门进行组织架构调整”，核心信息来自 东方财富 的公开报道。",
+        "从关键词看，这条新闻主要关联 AI、科技、东方财富 等方向，适合继续跟踪后续进展。",
         "如果需要更完整的事实细节和上下文，应点击原始报道查看全文。"
       ],
-      "background": "这条新闻发生在 AI、科技、RSS 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
-      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、RSS 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
+      "background": "这条新闻发生在 AI、科技、东方财富 持续受到关注的背景下。公开报道显示，事件涉及的主体、政策环境和市场预期仍在变化，因此需要结合原文和后续报道理解其完整脉络。",
+      "impact": "短期内，这一事件可能影响相关参与方的市场判断和舆论关注；中长期看，它也可能成为观察 AI、科技、东方财富 走向的一个信号。页面摘要仅提供快速浏览，具体判断仍应以原始报道为准。"
     }
   ]
 }
